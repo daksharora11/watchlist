@@ -1,12 +1,20 @@
 {
-  "updated": "2026-12-05T03:02:21+00:00",
+  "updated": "2026-12-08T02:47:18+00:00",
   "source": "Yahoo Finance with Stooq fallback; delayed about 15 minutes",
-  "quotes": {},
+  "quotes": {
+    "MRVL": {
+      "price": 146.71,
+      "prev": 151.91,
+      "hi52": 329.88,
+      "lo52": 70.69,
+      "asOf": "2026-12-07T21:00:01+00:00",
+      "source": "Yahoo Finance"
+    }
+  },
   "missing": [
     "MU",
     "SNDK",
     "LRCX",
-    "MRVL",
     "INTC",
     "NVDA",
     "COIN",
@@ -17,5 +25,12 @@
     "VST",
     "CEG"
   ],
-  "pulse": []
+  "pulse": [
+    {
+      "label": "S&P 500",
+      "kind": "pct",
+      "price": 7222.54,
+      "prev": 7297.07
+    }
+  ]
 }
