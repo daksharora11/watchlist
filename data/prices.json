@@ -1,16 +1,7 @@
 {
-  "updated": "2026-12-08T23:55:36+00:00",
+  "updated": "2026-12-10T03:55:52+00:00",
   "source": "Yahoo Finance with Stooq fallback; delayed about 15 minutes",
-  "quotes": {
-    "HOOD": {
-      "price": 69.38,
-      "prev": 69.09,
-      "hi52": 139.75,
-      "lo52": 61.26,
-      "asOf": "2026-12-08T21:00:01+00:00",
-      "source": "Yahoo Finance"
-    }
-  },
+  "quotes": {},
   "missing": [
     "MU",
     "SNDK",
@@ -19,18 +10,12 @@
     "INTC",
     "NVDA",
     "COIN",
+    "HOOD",
     "MSTR",
     "VLO",
     "FRO",
     "VST",
     "CEG"
   ],
-  "pulse": [
-    {
-      "label": "Nasdaq",
-      "kind": "pct",
-      "price": 24026.105,
-      "prev": 23826.035
-    }
-  ]
+  "pulse": []
 }
