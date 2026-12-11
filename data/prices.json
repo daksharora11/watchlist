@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-10T03:55:52+00:00",
+  "updated": "2026-12-11T06:38:40+00:00",
   "source": "Yahoo Finance with Stooq fallback; delayed about 15 minutes",
-  "quotes": {},
+  "quotes": {
+    "MU": {
+      "price": 709.77,
+      "prev": 739.08,
+      "hi52": 1255.0,
+      "lo52": 221.69,
+      "asOf": "2026-12-10T21:00:00+00:00",
+      "source": "Yahoo Finance"
+    }
+  },
   "missing": [
-    "MU",
     "SNDK",
     "LRCX",
     "MRVL",
@@ -17,5 +25,12 @@
     "VST",
     "CEG"
   ],
-  "pulse": []
+  "pulse": [
+    {
+      "label": "Nasdaq",
+      "kind": "pct",
+      "price": 23334.34,
+      "prev": 24063.383
+    }
+  ]
 }
