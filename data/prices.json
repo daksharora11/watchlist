@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:19:20+00:00",
+  "updated": "2026-12-16T21:32:46+00:00",
   "source": "Yahoo Finance with Stooq fallback; delayed about 15 minutes",
   "quotes": {},
   "missing": [
@@ -17,12 +17,5 @@
     "VST",
     "CEG"
   ],
-  "pulse": [
-    {
-      "label": "Nasdaq",
-      "kind": "pct",
-      "price": 23106.428,
-      "prev": 23308.75
-    }
-  ]
+  "pulse": []
 }
