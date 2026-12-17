@@ -1,34 +1,50 @@
 {
-  "updated": "2026-12-17T01:56:17+00:00",
+  "updated": "2026-12-17T18:13:20+00:00",
   "source": "Yahoo Finance with Stooq fallback; delayed about 15 minutes",
-  "quotes": {},
+  "quotes": {
+    "SNDK": {
+      "price": 97.38,
+      "prev": 92.01,
+      "hi52": 294.299,
+      "lo52": 26.75,
+      "asOf": "2026-12-17T18:10:08+00:00",
+      "source": "Yahoo Finance"
+    },
+    "INTC": {
+      "price": 57.885,
+      "prev": 53.65,
+      "hi52": 142.35,
+      "lo52": 34.95,
+      "asOf": "2026-12-17T18:10:46+00:00",
+      "source": "Yahoo Finance"
+    },
+    "COIN": {
+      "price": 92.34,
+      "prev": 86.57,
+      "hi52": 263.07,
+      "lo52": 84.7,
+      "asOf": "2026-12-17T18:10:58+00:00",
+      "source": "Yahoo Finance"
+    },
+    "VST": {
+      "price": 135.45,
+      "prev": 130.27,
+      "hi52": 182.56,
+      "lo52": 110.89,
+      "asOf": "2026-12-17T18:12:00+00:00",
+      "source": "Yahoo Finance"
+    }
+  },
   "missing": [
     "MU",
-    "SNDK",
     "LRCX",
     "MRVL",
-    "INTC",
     "NVDA",
-    "COIN",
     "HOOD",
     "MSTR",
     "VLO",
     "FRO",
-    "VST",
     "CEG"
   ],
-  "pulse": [
-    {
-      "label": "S&P 500",
-      "kind": "pct",
-      "price": 6974.08,
-      "prev": 6984.58
-    },
-    {
-      "label": "Dow",
-      "kind": "pct",
-      "price": 47916.42,
-      "prev": 48499.6
-    }
-  ]
+  "pulse": []
 }
