@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:00:53+00:00",
+  "updated": "2026-12-18T21:38:46+00:00",
   "source": "Yahoo Finance with Stooq fallback; delayed about 15 minutes",
   "quotes": {},
   "missing": [
@@ -21,7 +21,7 @@
     {
       "label": "Dow",
       "kind": "pct",
-      "price": 49675.56,
+      "price": 49574.63,
       "prev": 48973.79
     }
   ]
