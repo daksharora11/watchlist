@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:03:55+00:00",
+  "updated": "2026-12-18T18:00:53+00:00",
   "source": "Yahoo Finance with Stooq fallback; delayed about 15 minutes",
   "quotes": {},
   "missing": [
@@ -17,5 +17,12 @@
     "VST",
     "CEG"
   ],
-  "pulse": []
+  "pulse": [
+    {
+      "label": "Dow",
+      "kind": "pct",
+      "price": 49675.56,
+      "prev": 48973.79
+    }
+  ]
 }
