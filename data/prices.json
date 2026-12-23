@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-22T19:50:00+00:00",
+  "updated": "2026-12-23T00:08:55+00:00",
   "source": "Yahoo Finance with Stooq fallback; delayed about 15 minutes",
   "quotes": {
-    "INTC": {
-      "price": 56.7,
-      "prev": 59.2,
-      "hi52": 142.35,
-      "lo52": 34.95,
-      "asOf": "2026-12-22T19:47:02+00:00",
+    "NVDA": {
+      "price": 134.93,
+      "prev": 141.44,
+      "hi52": 243.37,
+      "lo52": 118.25,
+      "asOf": "2026-12-22T21:00:00+00:00",
       "source": "Yahoo Finance"
     }
   },
@@ -16,7 +16,7 @@
     "SNDK",
     "LRCX",
     "MRVL",
-    "NVDA",
+    "INTC",
     "COIN",
     "HOOD",
     "MSTR",
@@ -25,5 +25,18 @@
     "VST",
     "CEG"
   ],
-  "pulse": []
+  "pulse": [
+    {
+      "label": "Nasdaq",
+      "kind": "pct",
+      "price": 24745.98,
+      "prev": 25017.283
+    },
+    {
+      "label": "Bitcoin",
+      "kind": "price",
+      "price": 47746.62,
+      "prev": 47973.51
+    }
+  ]
 }
