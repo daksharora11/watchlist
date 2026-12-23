@@ -1,22 +1,14 @@
 {
-  "updated": "2026-12-23T00:08:55+00:00",
+  "updated": "2026-12-23T19:46:26+00:00",
   "source": "Yahoo Finance with Stooq fallback; delayed about 15 minutes",
-  "quotes": {
-    "NVDA": {
-      "price": 134.93,
-      "prev": 141.44,
-      "hi52": 243.37,
-      "lo52": 118.25,
-      "asOf": "2026-12-22T21:00:00+00:00",
-      "source": "Yahoo Finance"
-    }
-  },
+  "quotes": {},
   "missing": [
     "MU",
     "SNDK",
     "LRCX",
     "MRVL",
     "INTC",
+    "NVDA",
     "COIN",
     "HOOD",
     "MSTR",
@@ -27,16 +19,10 @@
   ],
   "pulse": [
     {
-      "label": "Nasdaq",
+      "label": "S&P 500",
       "kind": "pct",
-      "price": 24745.98,
-      "prev": 25017.283
-    },
-    {
-      "label": "Bitcoin",
-      "kind": "price",
-      "price": 47746.62,
-      "prev": 47973.51
+      "price": 7359.47,
+      "prev": 7318.07
     }
   ]
 }
