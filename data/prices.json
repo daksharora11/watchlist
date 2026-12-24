@@ -1,29 +1,14 @@
 {
-  "updated": "2026-12-24T19:23:59+00:00",
+  "updated": "2026-12-24T23:43:02+00:00",
   "source": "Yahoo Finance with Stooq fallback; delayed about 15 minutes",
-  "quotes": {
-    "SNDK": {
-      "price": 87.46,
-      "prev": 87.315,
-      "hi52": 294.299,
-      "lo52": 29.405,
-      "asOf": "2026-12-24T18:00:00+00:00",
-      "source": "Yahoo Finance"
-    },
-    "NVDA": {
-      "price": 141.83,
-      "prev": 140.81,
-      "hi52": 243.37,
-      "lo52": 118.25,
-      "asOf": "2026-12-24T18:00:00+00:00",
-      "source": "Yahoo Finance"
-    }
-  },
+  "quotes": {},
   "missing": [
     "MU",
+    "SNDK",
     "LRCX",
     "MRVL",
     "INTC",
+    "NVDA",
     "COIN",
     "HOOD",
     "MSTR",
