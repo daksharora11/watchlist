@@ -1,20 +1,12 @@
 {
-  "updated": "2026-12-25T19:13:03+00:00",
+  "updated": "2026-12-25T23:29:16+00:00",
   "source": "Yahoo Finance with Stooq fallback; delayed about 15 minutes",
-  "quotes": {
-    "MRVL": {
-      "price": 160.61,
-      "prev": 164.58,
-      "hi52": 329.88,
-      "lo52": 70.69,
-      "asOf": "2026-12-24T18:00:01+00:00",
-      "source": "Yahoo Finance"
-    }
-  },
+  "quotes": {},
   "missing": [
     "MU",
     "SNDK",
     "LRCX",
+    "MRVL",
     "INTC",
     "NVDA",
     "COIN",
